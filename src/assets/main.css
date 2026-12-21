@@ -1,0 +1,114 @@
+:root {
+  /* Gruvbox Light (Default) */
+  --bg: #fbf1c7;
+  --bg-soft: #f2e5bc;
+  --bg-card: #ebdbb2;
+  --bg-muted: #d5c4a1;
+  --fg: #3c3836;
+  --fg-strong: #282828;
+  --fg-muted: #665c54;
+  --border: #bdae93;
+
+  /* Earthy African + Gruvbox Accents */
+  --accent-terracotta: #af3a03; /* orange */
+  --accent-ochre: #b57614; /* yellow */
+  --accent-olive: #79740e; /* green */
+  --accent-clay: #9d0006; /* red */
+  --accent-teal: #427b58; /* aqua */
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+  --max-width: 1040px;
+  --radius: 8px;
+}
+
+[data-theme='dark'] {
+  /* Gruvbox Dark */
+  --bg: #282828;
+  --bg-soft: #32302f;
+  --bg-card: #3c3836;
+  --bg-muted: #504945;
+  --fg: #ebdbb2;
+  --fg-strong: #fbf1c7;
+  --fg-muted: #bdae93;
+  --border: #665c54;
+
+  --accent-terracotta: #fe8019;
+  --accent-ochre: #fabd2f;
+  --accent-olive: #b8bb26;
+  --accent-clay: #fb4934;
+  --accent-teal: #8ec07c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+a {
+  color: var(--accent-terracotta);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+  margin-bottom: 0.35rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.btn:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--accent-terracotta);
+  color: #fbf1c7;
+}
+
+.btn-outline {
+  border-color: var(--border);
+  color: var(--fg-strong);
+  background: transparent;
+}
